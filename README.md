@@ -6,11 +6,11 @@ I'm currently focused on growing as a frontend developer and looking for an inte
 
 ## About me
 
-- 🌍 Based in Nairobi, Kenya
-- 💻 Working with HTML, CSS, JavaScript, React, and TypeScript
-- 🎨 Also work in graphic design, including brand identity, advertising, and promotional design
-- 🎓 Completed coursework for a Diploma in Computer Science at Kiambu National Polytechnic. Graduation is expected in 2027.
-- 🔎 Open to frontend development internships, junior roles, graphic design opportunities, and freelance projects
+- Based in Nairobi, Kenya
+- Working with HTML, CSS, JavaScript, React, and TypeScript
+- Also work in graphic design, including brand identity, advertising, and promotional design
+- Completed coursework for a Diploma in Computer Science at Kiambu National Polytechnic. Graduation is expected in 2027.
+- Open to frontend development internships, junior roles, graphic design opportunities, and freelance projects
 
 ## Tech and creative tools
 
@@ -37,19 +37,19 @@ I'm currently focused on growing as a frontend developer and looking for an inte
 ### [Duka Digital](https://github.com/fredrickmwendwa/duka-digital)
 A mobile-first storefront concept for a Kenyan small business. Includes product discovery, filters, cart management, checkout validation, simulated M-Pesa payment instructions, and WhatsApp order handoff.
 
-**Built with:** React, JavaScript, Vite, React Router, CSS Modules  
+**Built with:** React, JavaScript, Vite, React Router, CSS Modules
 [Live demo](https://dukadigitalke.vercel.app/)
 
 ### [Nyumba Nest](https://github.com/fredrickmwendwa/nyumba-nest)
 A property discovery and viewing-enquiry frontend concept for a fictional Nairobi real estate agency. Includes property search, filters, saved listings, affordability calculators, and enquiry flows.
 
-**Built with:** React, JavaScript, React Router, Vite, CSS, Vitest  
+**Built with:** React, JavaScript, React Router, Vite, CSS, Vitest
 [Live demo](https://nyumbanestke.vercel.app/)
 
 ### [Kijiji Eats](https://github.com/fredrickmwendwa/kijiji-eats)
 A mobile-first restaurant website concept for a fictional Nairobi nyama choma restaurant. Features an interactive menu, item customisation, cart, and WhatsApp ordering.
 
-**Built with:** React, JavaScript, Vite, React Router, CSS  
+**Built with:** React, JavaScript, Vite, React Router, CSS
 [Live demo](https://kijijieats.vercel.app/)
 
 ## Other projects
