@@ -1,4 +1,4 @@
-# Hi, I'm Fredrick Mwendwa 👋
+# Hi, I'm Fredrick Mwendwa
 
 I'm a frontend developer and self-taught graphic designer based in Nairobi, Kenya. I enjoy building responsive web experiences and creating visual designs that help businesses communicate clearly.
 
